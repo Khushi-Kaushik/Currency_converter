@@ -33,5 +33,4 @@ class DefaultRepository @Inject constructor(
             Resource.Error(e.message ?: "An error occurred")
         }
     }
-
 }
